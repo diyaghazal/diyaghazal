@@ -15,6 +15,6 @@ Education
 
 Connect With Me
 - Email: diyaghazal932@gmail.com
-- GitHub: "@diyaghazal" (https://github.com/diyaghazal)
+- GitHub: diyaghazal (https://github.com/diyaghazal)
 
 Learning, building and growing one step at a time.
